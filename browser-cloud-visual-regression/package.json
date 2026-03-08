@@ -1,0 +1,21 @@
+{
+  "name": "visual-regression",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "tsx index.ts",
+    "dev": "tsx watch index.ts"
+  },
+  "dependencies": {
+    "@testmuai/browser-cloud": "^1.0.1",
+    "dotenv": "^16.0.0",
+    "pixelmatch": "^5.3.0",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pixelmatch": "^5.2.6",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
