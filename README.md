@@ -72,6 +72,7 @@ Each example lives in its own directory. Clone the repo, then `cd` into the one 
 | [**browser-cloud-openai-computer-use**](./browser-cloud-openai-computer-use) | OpenAI vision + Browser Cloud screenshot and analysis. |
 | [**browser-cloud-gemini-computer-use**](./browser-cloud-gemini-computer-use) | Google Gemini + Browser Cloud for vision-based automation. |
 | [**browser-cloud-magnitude**](./browser-cloud-magnitude) | Magnitude agent with a cloud Playwright page. |
+| [**browser-cloud-crewai**](./browser-cloud-crewai) | CrewAI agent (Python) with a custom tool that opens a cloud Chrome page over CDP. |
 
 ### Session & configuration
 
